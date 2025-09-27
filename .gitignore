@@ -1,0 +1,17 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+cdk.context.json
+
+.env
+.envrc.private
+
+# SOPS configuration (generated after core deployment)
+sops/.sops.yaml
+
+CLAUDE.md

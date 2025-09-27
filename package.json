@@ -1,0 +1,42 @@
+{
+  "name": "infra",
+  "version": "0.1.0",
+  "bin": {
+    "infra": "bin/infra.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk",
+    "cdk:auth": "cdk --app 'npx ts-node bin/auth.ts'",
+    "cdk:auth:synth": "cdk synth --app 'npx ts-node bin/auth.ts'",
+    "cdk:auth:deploy": "cdk deploy --app 'npx ts-node bin/auth.ts' --all",
+    "cdk:auth:diff": "cdk diff --app 'npx ts-node bin/auth.ts'",
+    "cdk:auth:destroy": "cdk destroy --app 'npx ts-node bin/auth.ts' --all",
+    "cdk:auth:list": "cdk list --app 'npx ts-node bin/auth.ts'",
+    "cdk:auth:bootstrap": "cdk bootstrap --app 'npx ts-node bin/auth.ts'",
+    "cdk:core": "cdk --app 'npx ts-node bin/core.ts'",
+    "cdk:core:synth": "cdk synth --app 'npx ts-node bin/core.ts'",
+    "cdk:core:deploy": "cdk deploy --app 'npx ts-node bin/core.ts' --all",
+    "cdk:core:diff": "cdk diff --app 'npx ts-node bin/core.ts'",
+    "cdk:core:destroy": "cdk destroy --app 'npx ts-node bin/core.ts' --all",
+    "cdk:core:list": "cdk list --app 'npx ts-node bin/core.ts'",
+    "cdk:project": "cdk --app 'npx ts-node bin/project.ts'",
+    "cdk:project:synth": "cdk synth --app 'npx ts-node bin/project.ts'",
+    "cdk:project:deploy": "cdk deploy --app 'npx ts-node bin/project.ts' --all",
+    "cdk:project:diff": "cdk diff --app 'npx ts-node bin/project.ts'",
+    "cdk:project:destroy": "cdk destroy --app 'npx ts-node bin/project.ts' --all",
+    "cdk:project:list": "cdk list --app 'npx ts-node bin/project.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "22.7.9",
+    "aws-cdk": "2.1021.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.6.3"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.0.0",
+    "constructs": "^10.0.0",
+    "dotenv": "^17.2.0"
+  }
+}
